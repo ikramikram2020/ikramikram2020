@@ -1,94 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,40:6a1b9a,70:9c27b0&height=200&section=header&text=Hi,%20I'm%20Kawthar%20Ikram%20👋&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer%20·%20Algeria%20🇩🇿&descAlignY=65&descSize=17&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0010,30:1a0035,60:4a0080,100:7b00cc&height=220&section=header&text=Hi%2C%20I%20am%20Kawthar%20%F0%9F%91%8B&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20Algeria%20%F0%9F%87%A9%F0%9F%87%BF&descSize=17&descAlignY=65&descColor=d8b4fe"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=CE93D8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+💜;Frontend+%2B+Backend+%2B+Mobile;Next.js+·+React+·+TypeScript;Supabase+·+PostgreSQL+·+Node.js;Building+real+products+from+scratch+🚀;Clean+code+%2B+beautiful+UI+✨" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%92%9C;Next.js+%C2%B7+React+%C2%B7+TypeScript;Supabase+%C2%B7+Node.js+%C2%B7+PostgreSQL;Web+%2B+Mobile+%2B+Cyber+Security+%F0%9F%94%90;Building+clean+%26+beautiful+products+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=9c27b0&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/YOUR_USERNAME?color=7b1fa2&style=for-the-badge&logo=github&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=ikramikram2020&style=flat-square&color=7c3aed&label=Profile+Views)
+&nbsp;
+[![Followers](https://img.shields.io/github/followers/ikramikram2020?style=flat-square&color=7c3aed&logo=github&label=Followers)](https://github.com/ikramikram2020?tab=followers)
+
+</div>
+
+<br/>
+
+---
+
+### 👩‍💻 About Me
+
+```typescript
+const kawthar = {
+  role      : "Full Stack Developer",
+  location  : "Algeria 🇩🇿",
+  stack     : ["Next.js", "React", "TypeScript", "Supabase", "Node.js"],
+  focus     : ["Web Apps", "Mobile Apps","UI/UX"],
+  learning  : "Cyber Security 🔐",
+  available : true,
+  motto     : "Build fast. Ship clean. Make it beautiful."
+};
+```
+
+- 🔭 &nbsp; Building **full-stack products** end to end — from DB to UI
+- 🎨 &nbsp; Obsessed with **clean code** and **pixel-perfect interfaces**
+- 🔐 &nbsp; Currently learning **Cyber Security** — diving deep into the field
+- 🌱 &nbsp; Always exploring **new patterns** and **better ways to build**
+- 💬 &nbsp; Ask me about **Next.js · Supabase · TypeScript · UI systems**
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**✦ Frontend**
+
+![Next.js](https://img.shields.io/badge/Next.js-0a0010?style=for-the-badge&logo=next.js&logoColor=a855f7)
+![React](https://img.shields.io/badge/React-0a0010?style=for-the-badge&logo=react&logoColor=a855f7)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0010?style=for-the-badge&logo=typescript&logoColor=a855f7)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0010?style=for-the-badge&logo=javascript&logoColor=a855f7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0a0010?style=for-the-badge&logo=tailwind-css&logoColor=a855f7)
+![HTML5](https://img.shields.io/badge/HTML5-0a0010?style=for-the-badge&logo=html5&logoColor=a855f7)
+![CSS3](https://img.shields.io/badge/CSS3-0a0010?style=for-the-badge&logo=css3&logoColor=a855f7)
+
+**✦ Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-0a0010?style=for-the-badge&logo=node.js&logoColor=a855f7)
+![Supabase](https://img.shields.io/badge/Supabase-0a0010?style=for-the-badge&logo=supabase&logoColor=a855f7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0010?style=for-the-badge&logo=postgresql&logoColor=a855f7)
+![Prisma](https://img.shields.io/badge/Prisma-0a0010?style=for-the-badge&logo=prisma&logoColor=a855f7)
+![REST API](https://img.shields.io/badge/REST_API-0a0010?style=for-the-badge&logo=fastapi&logoColor=a855f7)
+
+**✦ Mobile & Tools**
+
+![Expo](https://img.shields.io/badge/Expo-0a0010?style=for-the-badge&logo=expo&logoColor=a855f7)
+![PWA](https://img.shields.io/badge/PWA-0a0010?style=for-the-badge&logo=pwa&logoColor=a855f7)
+![Git](https://img.shields.io/badge/Git-0a0010?style=for-the-badge&logo=git&logoColor=a855f7)
+![GitHub](https://img.shields.io/badge/GitHub-0a0010?style=for-the-badge&logo=github&logoColor=a855f7)
+![VS Code](https://img.shields.io/badge/VS_Code-0a0010?style=for-the-badge&logo=visual-studio-code&logoColor=a855f7)
+![Figma](https://img.shields.io/badge/Figma-0a0010?style=for-the-badge&logo=figma&logoColor=a855f7)
+![Vercel](https://img.shields.io/badge/Vercel-0a0010?style=for-the-badge&logo=vercel&logoColor=a855f7)
+![Docker](https://img.shields.io/badge/Docker-0a0010?style=for-the-badge&logo=docker&logoColor=a855f7)
+
+**✦ Learning**
+
+![Cyber Security](https://img.shields.io/badge/Cyber_Security-0a0010?style=for-the-badge&logo=hackthebox&logoColor=a855f7)
+![Linux](https://img.shields.io/badge/Linux-0a0010?style=for-the-badge&logo=linux&logoColor=a855f7)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0a0010?style=for-the-badge&logo=kalilinux&logoColor=a855f7)
 
 </div>
 
 ---
-
-<div align="center">
-
-### 💜 Frontend
-
-![Next.js](https://img.shields.io/badge/Next.js-1a0533?style=for-the-badge&logo=nextdotjs&logoColor=ce93d8)
-![React](https://img.shields.io/badge/React-1a0533?style=for-the-badge&logo=react&logoColor=ce93d8)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a0533?style=for-the-badge&logo=typescript&logoColor=ce93d8)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a0533?style=for-the-badge&logo=javascript&logoColor=ce93d8)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1a0533?style=for-the-badge&logo=tailwind-css&logoColor=ce93d8)
-![HTML5](https://img.shields.io/badge/HTML5-1a0533?style=for-the-badge&logo=html5&logoColor=ce93d8)
-![CSS3](https://img.shields.io/badge/CSS3-1a0533?style=for-the-badge&logo=css3&logoColor=ce93d8)
-
-### 🔮 Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-1a0533?style=for-the-badge&logo=node.js&logoColor=ce93d8)
-![Supabase](https://img.shields.io/badge/Supabase-1a0533?style=for-the-badge&logo=supabase&logoColor=ce93d8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a0533?style=for-the-badge&logo=postgresql&logoColor=ce93d8)
-![REST API](https://img.shields.io/badge/REST_API-1a0533?style=for-the-badge&logo=fastapi&logoColor=ce93d8)
-
-### 📱 Mobile
-
-![React Native](https://img.shields.io/badge/React_Native-1a0533?style=for-the-badge&logo=react&logoColor=ce93d8)
-![PWA](https://img.shields.io/badge/PWA-1a0533?style=for-the-badge&logo=pwa&logoColor=ce93d8)
-
-### 🛠️ Tools & Workflow
-
-![Git](https://img.shields.io/badge/Git-1a0533?style=for-the-badge&logo=git&logoColor=ce93d8)
-![GitHub](https://img.shields.io/badge/GitHub-1a0533?style=for-the-badge&logo=github&logoColor=ce93d8)
-![VS Code](https://img.shields.io/badge/VS_Code-1a0533?style=for-the-badge&logo=visual-studio-code&logoColor=ce93d8)
-![Figma](https://img.shields.io/badge/Figma-1a0533?style=for-the-badge&logo=figma&logoColor=ce93d8)
-![Vercel](https://img.shields.io/badge/Vercel-1a0533?style=for-the-badge&logo=vercel&logoColor=ce93d8)
-![Docker](https://img.shields.io/badge/Docker-1a0533?style=for-the-badge&logo=docker&logoColor=ce93d8)
-
-</div>
-
----
-
-<div align="center">
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=1a0533&border_color=9c27b0&title_color=ce93d8&icon_color=9c27b0&text_color=e1bee7&count_private=true&hide_border=false" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=1a0533&border_color=9c27b0&title_color=ce93d8&text_color=e1bee7&hide_border=false" height="165"/>
+<div align="center">
 
-<br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ikramikram2020&show_icons=true&theme=midnight-purple&bg_color=0a0010&border_color=7c3aed&title_color=a855f7&icon_color=7c3aed&text_color=e9d5ff&count_private=true&hide_border=false"/>
+&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikramikram2020&layout=compact&theme=midnight-purple&bg_color=0a0010&border_color=7c3aed&title_color=a855f7&text_color=e9d5ff&hide_border=false&langs_count=6"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&background=1a0533&border=9c27b0&stroke=9c27b0&ring=ce93d8&fire=e040fb&currStreakNum=ffffff&sideNums=e1bee7&currStreakLabel=ce93d8&sideLabels=ce93d8&dates=9e9e9e" width="500"/>
+<br/><br/>
+
+<img width="500" src="https://streak-stats.demolab.com?user=ikramikram2020&theme=midnight-purple&background=0a0010&border=7c3aed&stroke=7c3aed&ring=a855f7&fire=9333ea&currStreakNum=ffffff&sideNums=e9d5ff&currStreakLabel=a855f7&sideLabels=a855f7&dates=888888"/>
 
 </div>
 
 ---
 
+### 📈 Contribution Graph
+
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=1a0533&color=ce93d8&line=9c27b0&point=e040fb&area=true&area_color=6a1b9a&border_color=9c27b0)](https://github.com/YOUR_USERNAME)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ikramikram2020&bg_color=0a0010&color=a855f7&line=7c3aed&point=9333ea&area=true&area_color=4a0080&border_color=7c3aed&hide_border=false)](https://github.com/ikramikram2020)
 
 </div>
 
 ---
 
+### 🔗 Connect With Me
+
 <div align="center">
 
-<br/>
-
-![Coding](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-
-<br/>
-
-> *"First, solve the problem. Then, write the code."* 💜
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0010?style=for-the-badge&logo=linkedin&logoColor=a855f7)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a0010?style=for-the-badge&logo=vercel&logoColor=a855f7)](https://YOUR_PORTFOLIO.dev)
+[![Gmail](https://img.shields.io/badge/Gmail-0a0010?style=for-the-badge&logo=gmail&logoColor=a855f7)](mailto:YOUR_EMAIL)
+[![Twitter](https://img.shields.io/badge/Twitter-0a0010?style=for-the-badge&logo=x&logoColor=a855f7)](https://twitter.com/YOUR_HANDLE)
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9c27b0,50:6a1b9a,100:2d1b69&height=120&section=footer" width="100%"/>
+> *"The details are not the details — they make the design."*
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b00cc,40:4a0080,70:1a0035,100:0a0010&height=120&section=footer"/>
 
 </div>
