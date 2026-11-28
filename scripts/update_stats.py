@@ -61,24 +61,24 @@ def text(x,y,value,size=18,color=WHITE,weight=400):
 
 
 def render(data: dict, mobile: bool = False) -> str:
-    w,h=(600,370) if mobile else (1000,234)
+    w,h=(600,310) if mobile else (1000,180)
     body=f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="20" fill="{BG}" stroke="{LINE}"/>'
     body+=text(w/2,36,'PUBLIC SIGNAL / @'+data['user'],20 if mobile else 15,MUTED)
     values=[('PUBLIC REPOS',data['public_repos'],CYAN),('REPO STARS',data['stars'],PINK),('FORKS RECEIVED',data['forks'],CYAN),('FOLLOWERS',data['followers'],PINK)]
     for i,(label,n,color) in enumerate(values):
         col,row=(i%2,i//2) if mobile else (i,0)
         x=(col+.5)*(w/(2 if mobile else 4))
-        y=111+row*116 if mobile else 119
-        body+=text(x,y,format(n,','),46 if mobile else 48,color,600)
-        body+=text(x,y+31,label,20 if mobile else 13,WHITE,500)
+        y=98+row*94 if mobile else 96
+        body+=text(x,y,format(n,','),42 if mobile else 40,color,600)
+        body+=text(x,y+28,label,20 if mobile else 13,WHITE,500)
     if mobile:
-        body+=f'<path d="M300 65V278M60 172H540" fill="none" stroke="{LINE}"/>'
-        body+=text(w/2,316,'PUBLIC SNAPSHOT / '+data['date']+' UTC',16,MUTED)
-        body+=text(w/2,344,'Public owned repositories, including forks',16,MUTED)
+        body+=f'<path d="M300 55V236M60 153H540" fill="none" stroke="{LINE}"/>'
+        body+=text(w/2,268,'PUBLIC SNAPSHOT / '+data['date']+' UTC',16,MUTED)
+        body+=text(w/2,292,'Public owned repositories, including forks',16,MUTED)
     else:
-        body+=f'<path d="M250 73V166M500 73V166M750 73V166M35 185H965" fill="none" stroke="{LINE}"/>'
-        body+=text(w/2,214,'PUBLIC SNAPSHOT / '+data['date']+' UTC · Public owned repositories, including forks',12,MUTED)
-    body+=f'<path class="data-signal" d="M35 {h-49}H{w-35}" fill="none" stroke="{CYAN}" stroke-opacity=".55" stroke-dasharray="20 180"/>'
+        body+=f'<path d="M250 55V135M500 55V135M750 55V135M35 144H965" fill="none" stroke="{LINE}"/>'
+        body+=text(w/2,166,'PUBLIC SNAPSHOT / '+data['date']+' UTC · Public owned repositories, including forks',12,MUTED)
+    body+=f'<path class="data-signal" d="M35 {246 if mobile else 144}H{w-35}" fill="none" stroke="{CYAN}" stroke-opacity=".55" stroke-dasharray="20 180"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
 <style>.data-signal{{animation:data 5s linear infinite}}@keyframes data{{to{{stroke-dashoffset:-400}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style><title id="title">{escape(data['user'])} — public GitHub snapshot</title><desc id="desc">{data['public_repos']} public repositories; {data['stars']} repository stars and {data['forks']} forks received; {data['followers']} followers. Repository totals cover public owned repositories, including forks. Fetched {data['date']} UTC. Not a count of private activity or total contributions.</desc>{body}</svg>'''
 

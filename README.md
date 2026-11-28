@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-    <img src="./assets/hero.svg" width="760" alt="Kawthar Ikram — Full-stack developer · AI student · Exploring cybersecurity">
+    <img src="./assets/hero.svg" width="1000" alt="Kawthar Ikram — Full-stack developer · AI student · Exploring cybersecurity">
   </picture>
 </p>
 
@@ -13,14 +13,14 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg">
-    <img src="./assets/terminal.svg" width="760" alt="Profile terminal: Kawthar Ikram, full-stack developer and AI student. Interests: web and mobile, intelligent systems, secure software. Exploring cybersecurity, one project at a time.">
+    <img src="./assets/terminal.svg" width="1000" alt="Profile terminal: Kawthar Ikram, full-stack developer and AI student. Interests: web and mobile, intelligent systems, secure software. Exploring cybersecurity.">
   </picture>
 </p>
 
 <h3 align="center">Tools I build with</h3>
 
 <p align="center">
-  <strong>LANGUAGES</strong><br><br>
+  <strong>LANGUAGES</strong><br>
   <img src="./assets/tech/typescript.svg" width="112" alt="TypeScript">
   <img src="./assets/tech/javascript.svg" width="112" alt="JavaScript">
   <img src="./assets/tech/python.svg" width="112" alt="Python">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <strong>WEB &amp; MOBILE</strong><br><br>
+  <strong>WEB &amp; MOBILE</strong><br>
   <img src="./assets/tech/react.svg" width="112" alt="React">
   <img src="./assets/tech/next-js.svg" width="112" alt="Next.js">
   <img src="./assets/tech/react-native.svg" width="112" alt="React Native">
@@ -38,20 +38,20 @@
 </p>
 
 <p align="center">
-  <strong>BACKEND</strong><br><br>
+  <strong>BACKEND</strong><br>
   <img src="./assets/tech/node-js.svg" width="112" alt="Node.js">
   <img src="./assets/tech/supabase.svg" width="112" alt="Supabase">
   <img src="./assets/tech/firebase.svg" width="112" alt="Firebase">
 </p>
 
 <p align="center">
-  <strong>DATABASES</strong><br><br>
+  <strong>DATABASES</strong><br>
   <img src="./assets/tech/postgresql.svg" width="112" alt="PostgreSQL">
   <img src="./assets/tech/mysql.svg" width="112" alt="MySQL">
 </p>
 
 <p align="center">
-  <strong>AI &amp; DATA</strong><br><br>
+  <strong>AI &amp; DATA</strong><br>
   <img src="./assets/tech/numpy.svg" width="112" alt="NumPy">
   <img src="./assets/tech/pandas.svg" width="112" alt="Pandas">
   <img src="./assets/tech/scikit-learn.svg" width="112" alt="Scikit-learn">
@@ -60,7 +60,7 @@
 </p>
 
 <p align="center">
-  <strong>TOOLS &amp; DEPLOYMENT</strong><br><br>
+  <strong>TOOLS &amp; DEPLOYMENT</strong><br>
   <img src="./assets/tech/git.svg" width="112" alt="Git">
   <img src="./assets/tech/github.svg" width="112" alt="GitHub">
   <img src="./assets/tech/vs-code.svg" width="112" alt="VS Code">
@@ -72,7 +72,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
-    <img src="./assets/stats.svg" width="700" alt="Public GitHub snapshot for ikramikram2020: public repositories, stars received, forks received, and followers. Updated date appears on the card.">
+    <img src="./assets/stats.svg" width="1000" alt="Public GitHub snapshot for ikramikram2020: public repositories, stars received, forks received, and followers. Updated date appears on the card.">
   </picture>
 </p>
 
@@ -89,6 +89,6 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg">
-    <img src="./assets/footer.svg" width="760" alt="Build with intention. Keep exploring. — Kawthar Ikram">
+    <img src="./assets/footer.svg" width="1000" alt="Build with intention. Keep exploring. — Kawthar Ikram">
   </picture>
 </p>
