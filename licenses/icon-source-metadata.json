@@ -1,0 +1,150 @@
+[
+  {
+    "title": "C",
+    "slug": "c",
+    "hex": "A8B9CC",
+    "source": "https://commons.wikimedia.org/wiki/File:The_C_Programming_Language_logo.svg"
+  },
+  {
+    "title": "Expo",
+    "slug": "expo",
+    "hex": "1C2024",
+    "source": "https://expo.dev/brand/",
+    "guidelines": "https://expo.dev/brand/"
+  },
+  {
+    "title": "Firebase",
+    "slug": "firebase",
+    "hex": "DD2C00",
+    "source": "https://firebase.google.com/brand-guidelines",
+    "guidelines": "https://firebase.google.com/brand-guidelines"
+  },
+  {
+    "title": "Git",
+    "slug": "git",
+    "hex": "F03C2E",
+    "source": "https://git-scm.com/community/logos",
+    "license": {
+      "type": "CC-BY-3.0"
+    }
+  },
+  {
+    "title": "GitHub",
+    "slug": "github",
+    "hex": "181717",
+    "source": "https://github.com/logos",
+    "guidelines": "https://github.com/logos"
+  },
+  {
+    "title": "JavaScript",
+    "slug": "javascript",
+    "hex": "F7DF1E",
+    "source": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+    "license": {
+      "type": "MIT"
+    }
+  },
+  {
+    "title": "Jupyter",
+    "slug": "jupyter",
+    "hex": "F37626",
+    "source": "https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg",
+    "guidelines": "https://github.com/jupyter/design"
+  },
+  {
+    "title": "MySQL",
+    "slug": "mysql",
+    "hex": "4479A1",
+    "source": "https://www.mysql.com/about/legal/logos.html",
+    "guidelines": "https://www.mysql.com/about/legal/logos.html"
+  },
+  {
+    "title": "Next.js",
+    "slug": "nextdotjs",
+    "hex": "000000",
+    "source": "https://vercel.com/design/brands#next-js",
+    "guidelines": "https://vercel.com/design/brands#next-js"
+  },
+  {
+    "title": "Node.js",
+    "slug": "nodedotjs",
+    "hex": "5FA04E",
+    "source": "https://nodejs.org/en/about/branding",
+    "guidelines": "https://nodejs.org/en/about/branding"
+  },
+  {
+    "title": "NumPy",
+    "slug": "numpy",
+    "hex": "013243",
+    "source": "https://numpy.org/press-kit/",
+    "guidelines": "https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md"
+  },
+  {
+    "title": "pandas",
+    "slug": "pandas",
+    "hex": "150458",
+    "source": "https://pandas.pydata.org/about/citing.html",
+    "guidelines": "https://pandas.pydata.org/about/citing.html"
+  },
+  {
+    "title": "PostgreSQL",
+    "slug": "postgresql",
+    "hex": "4169E1",
+    "source": "https://wiki.postgresql.org/wiki/Logo",
+    "guidelines": "https://www.postgresql.org/about/policies/trademarks/"
+  },
+  {
+    "title": "Python",
+    "slug": "python",
+    "hex": "3776AB",
+    "source": "https://www.python.org/community/logos/",
+    "guidelines": "https://www.python.org/community/logos/"
+  },
+  {
+    "title": "React",
+    "slug": "react",
+    "hex": "61DAFB",
+    "source": "https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg",
+    "aliases": {
+      "dup": [
+        {
+          "title": "React Native",
+          "source": "https://reactnative.dev"
+        }
+      ]
+    }
+  },
+  {
+    "title": "scikit-learn",
+    "slug": "scikitlearn",
+    "hex": "F7931E",
+    "source": "https://github.com/scikit-learn/scikit-learn/blob/c5ef2e985c13119001aa697e446ebb3dbcb326e5/doc/logos/scikit-learn-logo.svg"
+  },
+  {
+    "title": "Supabase",
+    "slug": "supabase",
+    "hex": "3FCF8E",
+    "source": "https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg"
+  },
+  {
+    "title": "Tailwind CSS",
+    "slug": "tailwindcss",
+    "hex": "06B6D4",
+    "source": "https://tailwindcss.com/brand",
+    "guidelines": "https://tailwindcss.com/brand"
+  },
+  {
+    "title": "TypeScript",
+    "slug": "typescript",
+    "hex": "3178C6",
+    "source": "https://www.typescriptlang.org/branding",
+    "guidelines": "https://www.typescriptlang.org/branding"
+  },
+  {
+    "title": "Vercel",
+    "slug": "vercel",
+    "hex": "000000",
+    "source": "https://vercel.com/geist/brands",
+    "guidelines": "https://vercel.com/geist/brands"
+  }
+]

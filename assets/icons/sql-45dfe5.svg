@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">SQL</title><desc id="desc">Monochrome SQL technology icon.</desc>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .ch, .reveal, .caret { opacity: 1 !important; } }
+</style><g transform="translate(8 8) scale(2.0)"><g fill="none" stroke="#45DFE5" stroke-width="1.7"><ellipse cx="12" cy="5" rx="9" ry="3.2"/><path d="M3 5V18.8c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2V5M3 11c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2"/></g></g></svg>
