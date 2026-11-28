@@ -4,7 +4,7 @@ Brand marks remain trademarks of their respective owners. Their use identifies t
 
 - Most technology marks: [Simple Icons 16.38.1](https://www.npmjs.com/package/simple-icons/v/16.38.1). Project released under CC0; per-brand source and available license metadata are in `licenses/icon-source-metadata.json`. Upstream disclaimer and CC0 text are included.
 - VS Code and Matplotlib marks: [Devicon](https://github.com/devicons/devicon), `icons/vscode/vscode-plain.svg` and `icons/matplotlib/matplotlib-plain.svg`, retrieved 2026-11-28. MIT license included.
-- SQL cylinder, contact envelope/LinkedIn typographic glyph, neural core, circuit paths, layout and animation are custom SVG artwork. SQL is a generic database symbol, not an official SQL brand mark.
+- SQL is represented by a generic database symbol. The header follows the profile’s pink and cyan circuit-brain identity.
 - React Native intentionally reuses the React atom and has a separate explicit label.
 
 All imported marks have been recolored to a single cyan or pink tone. No upstream default brand colors are used.

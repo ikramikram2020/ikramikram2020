@@ -1,5 +1,3 @@
-<!-- Custom SVG artwork is self-contained. Contact placeholders are near the bottom. -->
-
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
@@ -85,12 +83,9 @@
 
 <p align="center">For project conversations, collaboration, and shared ideas.</p>
 
-<!-- CONTACT: Replace YOUR_EMAIL@example.com and YOUR-LINKEDIN-HANDLE before publishing.
-     Email and LinkedIn captions are intentionally marked as placeholders.
-     After editing URLs, replace placeholder captions in the two contact SVGs. -->
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="./assets/contact-email.svg" width="260" alt="Email — add your professional email address"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/"><img src="./assets/contact-linkedin.svg" width="260" alt="LinkedIn — add your profile URL"></a>
+  <a href="mailto:kawtharikram2020@gmail.com"><img src="./assets/contact-email.svg" width="260" alt="Email — kawtharikram2020@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/kawthar-ikram-160000fdf0/"><img src="./assets/contact-linkedin.svg" width="260" alt="LinkedIn — Kawthar Ikram"></a>
   <a href="https://github.com/ikramikram2020"><img src="./assets/contact-github.svg" width="260" alt="GitHub — ikramikram2020"></a>
 </p>
 

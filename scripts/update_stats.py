@@ -27,24 +27,20 @@ def fetch(url: str):
         return json.load(response)
 
 
-def collect(user: str, cached: Path | None = None) -> dict:
+def collect(user: str) -> dict:
     if not re.fullmatch(r'[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?', user):
         raise ValueError('Invalid GitHub username.')
-    if cached:
-        profile = json.loads((cached / 'github-user.json').read_text(encoding='utf-8-sig'))
-        repos = json.loads((cached / 'github-repos.json').read_text(encoding='utf-8-sig'))
+    profile = fetch(f'https://api.github.com/users/{urllib.parse.quote(user)}')
+    repos = []
+    for page in range(1, 101):
+        batch = fetch(f'https://api.github.com/users/{urllib.parse.quote(user)}/repos?type=owner&per_page=100&page={page}')
+        if not isinstance(batch, list):
+            raise ValueError('Unexpected repository response.')
+        repos.extend(batch)
+        if len(batch) < 100:
+            break
     else:
-        profile = fetch(f'https://api.github.com/users/{urllib.parse.quote(user)}')
-        repos = []
-        for page in range(1, 101):
-            batch = fetch(f'https://api.github.com/users/{urllib.parse.quote(user)}/repos?type=owner&per_page=100&page={page}')
-            if not isinstance(batch, list):
-                raise ValueError('Unexpected repository response.')
-            repos.extend(batch)
-            if len(batch) < 100:
-                break
-        else:
-            raise ValueError('Repository pagination exceeded the supported limit.')
+        raise ValueError('Repository pagination exceeded the supported limit.')
     if profile.get('login', '').lower() != user.lower():
         raise ValueError('The public profile does not match the requested account.')
     public = [r for r in repos if not r.get('private', False) and r.get('owner', {}).get('login', '').lower() == user.lower()]
@@ -82,16 +78,16 @@ def render(data: dict, mobile: bool = False) -> str:
     else:
         body+=f'<path d="M250 73V166M500 73V166M750 73V166M35 185H965" fill="none" stroke="{LINE}"/>'
         body+=text(w/2,214,'PUBLIC SNAPSHOT / '+data['date']+' UTC · Public owned repositories, including forks',12,MUTED)
+    body+=f'<path class="data-signal" d="M35 {h-49}H{w-35}" fill="none" stroke="{CYAN}" stroke-opacity=".55" stroke-dasharray="20 180"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
-<title id="title">{escape(data['user'])} — public GitHub snapshot</title><desc id="desc">{data['public_repos']} public repositories; {data['stars']} repository stars and {data['forks']} forks received; {data['followers']} followers. Repository totals cover public owned repositories, including forks. Fetched {data['date']} UTC. Not a count of private activity or total contributions.</desc>{body}</svg>'''
+<style>.data-signal{{animation:data 5s linear infinite}}@keyframes data{{to{{stroke-dashoffset:-400}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style><title id="title">{escape(data['user'])} — public GitHub snapshot</title><desc id="desc">{data['public_repos']} public repositories; {data['stars']} repository stars and {data['forks']} forks received; {data['followers']} followers. Repository totals cover public owned repositories, including forks. Fetched {data['date']} UTC. Not a count of private activity or total contributions.</desc>{body}</svg>'''
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--user',default='ikramikram2020')
-    parser.add_argument('--from-cache',type=Path,help=argparse.SUPPRESS)
     args=parser.parse_args()
-    data=collect(args.user,args.from_cache)
+    data=collect(args.user)
     assets=BASE/'assets'
     if not assets.is_dir():
         raise ValueError('Run this script from the supplied profile kit; assets/ is missing.')
